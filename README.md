@@ -20,7 +20,7 @@ A curated catalog of **desktop voice typing, dictation, and speech-to-text apps*
 
 ---
 
-## Full Comparison Table / Сводное сравнение 15 приложений
+## Full Comparison Table / Сводное сравнение 16 приложений
 
 | App | Category | OS | Execution | Languages | Free Tier | Pricing | Custom Dict | Highlights |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -29,6 +29,7 @@ A curated catalog of **desktop voice typing, dictation, and speech-to-text apps*
 | **[Superwhisper](https://superwhisper.com/)** | Desktop Dictation | macOS, iOS | Local + Cloud | 100+ | 15-min trial + local std | From $8.49/mo / lifetime | Yes | Local Apple Silicon + custom AI modes |
 | **[MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper)** | Desktop Dictation | macOS | Local (`whisper.cpp`) | 100+ | Free base models | ~$29-49 one-time | Yes | Offline Mac transcription + hotkey dictation |
 | **[Aqua Voice](https://withaqua.com/)** | Desktop Dictation | Win, macOS | Cloud | EN, multilingual | 1,000 words | From $8-10/mo (USD) | Yes | Low-latency streaming dictation & voice edits |
+| **[DictaFlow](https://dictaflow.io/)** | Desktop Dictation | Windows, macOS, iOS, Android | Cloud + Local Offline (Pro) | Multilingual (varies by model) | 2,000 cloud words/30 days | $9/mo or $84/yr (USD, direct) | Yes | Hold-to-talk cursor insertion, custom vocabulary, Windows Typing Mode |
 | **[FluidVoice](https://fluidvoice.app/)** | Desktop Dictation | macOS | Local / API | Multilingual | Free / BYOK | Free / BYOK | Limited | Lightweight macOS menu-bar dictation |
 | **[Spokenly](https://spokenly.app/)** | Desktop Dictation | macOS, iOS | Local + BYOK | 100+ | Free local models | Freemium / Pro | Yes | Supports local Whisper/Parakeet + BYOK keys |
 | **[WhisperTyping](https://whispertyping.com/)** | Desktop Dictation | Windows | Local + Cloud | 99+ | Free local / trial | Freemium | Basic | Hold-to-talk Windows Whisper utility |
