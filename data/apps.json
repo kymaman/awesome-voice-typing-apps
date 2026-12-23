@@ -52,6 +52,19 @@
     "url": "https://goodsnooze.gumroad.com/l/macwhisper"
   },
   {
+    "name": "Take Dictation",
+    "category": "Desktop Voice Typing",
+    "os": "macOS 26+ (Apple silicon)",
+    "execution": "On-device",
+    "languages": "English",
+    "free_tier": "14-day full trial, no card",
+    "pricing": "USD $9/mo for one Mac, or lifetime for up to 3 Macs at $29 through Dec 31, 2026, $39 from Jan 1, and $49 from Feb 1",
+    "billing": "USD",
+    "custom_dict": "Yes (My Words)",
+    "highlights": "Hotkey dictation inserts text at the cursor with on-device transcription and rule-based cleanup",
+    "url": "https://takedictation.com/"
+  },
+  {
     "name": "Aqua Voice",
     "category": "Desktop Voice Typing",
     "os": "Windows, macOS",

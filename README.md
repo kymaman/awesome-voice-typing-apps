@@ -20,7 +20,7 @@ A curated catalog of **desktop voice typing, dictation, and speech-to-text apps*
 
 ---
 
-## Full Comparison Table / Сводное сравнение 15 приложений
+## Full Comparison Table / Сводное сравнение 16 приложений
 
 | App | Category | OS | Execution | Languages | Free Tier | Pricing | Custom Dict | Highlights |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -28,6 +28,7 @@ A curated catalog of **desktop voice typing, dictation, and speech-to-text apps*
 | **[Wispr Flow](https://wisprflow.ai/)** | Desktop Dictation | Win, macOS, iOS | Cloud | 100+ (EN-first) | 2,000 words/week | From $12-15/mo (USD) | Yes | Context-aware styling across desktop apps |
 | **[Superwhisper](https://superwhisper.com/)** | Desktop Dictation | macOS, iOS | Local + Cloud | 100+ | 15-min trial + local std | From $8.49/mo / lifetime | Yes | Local Apple Silicon + custom AI modes |
 | **[MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper)** | Desktop Dictation | macOS | Local (`whisper.cpp`) | 100+ | Free base models | ~$29-49 one-time | Yes | Offline Mac transcription + hotkey dictation |
+| **[Take Dictation](https://takedictation.com/)** | Desktop Dictation | macOS 26+ (Apple silicon) | On-device | English | 14-day full trial, no card | USD $9/mo for one Mac, or lifetime for up to 3 Macs at $29 through Dec 31, 2026, $39 from Jan 1, and $49 from Feb 1 | Yes (My Words) | Hotkey dictation inserts text at the cursor with on-device transcription and rule-based cleanup |
 | **[Aqua Voice](https://withaqua.com/)** | Desktop Dictation | Win, macOS | Cloud | EN, multilingual | 1,000 words | From $8-10/mo (USD) | Yes | Low-latency streaming dictation & voice edits |
 | **[FluidVoice](https://fluidvoice.app/)** | Desktop Dictation | macOS | Local / API | Multilingual | Free / BYOK | Free / BYOK | Limited | Lightweight macOS menu-bar dictation |
 | **[Spokenly](https://spokenly.app/)** | Desktop Dictation | macOS, iOS | Local + BYOK | 100+ | Free local models | Freemium / Pro | Yes | Supports local Whisper/Parakeet + BYOK keys |
