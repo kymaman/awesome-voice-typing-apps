@@ -193,5 +193,18 @@
     "custom_dict": "AI chat & structured prompts (Kribsi)",
     "highlights": "Independent companion for long audio/video files, YouTube/VK/TikTok/Instagram links, Kribsi AI chat, REST API v1 & Remote MCP",
     "url": "https://transcrib.si/?utm_source=github&utm_medium=awesome&utm_campaign=awesome_voice_typing"
+  },
+  {
+        "name": "HearYou Voice",
+        "category": "Desktop Voice Typing",
+        "os": "Windows 10/11",
+        "execution": "Local, 100% offline",
+        "languages": "English, Hebrew, mixed EN+HE",
+        "free_tier": "14-day / 20,000-word trial (no card)",
+        "pricing": "$29 one-time (1 PC), $49 (2 PCs)",
+        "billing": "One-time purchase",
+        "custom_dict": "Not stated",
+        "highlights": "Hold or double-tap Ctrl+Win, types at the cursor in any app, no audio sent to the cloud",
+        "url": "https://gethearyou.com"
   }
 ]
